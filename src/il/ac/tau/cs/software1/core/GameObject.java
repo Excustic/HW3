@@ -2,6 +2,8 @@ package il.ac.tau.cs.software1.core;
 
 import il.ac.tau.cs.software1.components.*;
 import il.ac.tau.cs.software1.framework.*;
+
+import java.util.ArrayList;
 import java.util.List;
 
 public abstract class GameObject {
@@ -14,13 +16,12 @@ public abstract class GameObject {
 	protected TransformComponent transformComponent = new TransformComponent();
 	protected VelocityComponent velocityComponent = new VelocityComponent();
 
-	// TODO (Question 11): add a private field that holds the components of this
-	// object
 	private List<IComponent> components;
 
 	private boolean shouldDelete = false;
 
 	public GameObject() {
+		components = new ArrayList<>();
 		addComponent(transformComponent);
 		addComponent(velocityComponent);
 	}
