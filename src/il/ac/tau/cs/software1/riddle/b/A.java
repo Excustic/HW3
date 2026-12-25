@@ -13,7 +13,7 @@ public class A {
 	}
 
 	public static void printA(B b) {
-		B _ = new B(b, "");
+		B b = new B(b, ""); // apparently B _ = new B(..) breaks tests because of Java version mismatch
 	}
 
 	public void printA2() {
